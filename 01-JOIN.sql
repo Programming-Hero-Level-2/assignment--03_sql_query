@@ -1,0 +1,1 @@
+SELECT booking_id, users.name AS customer_name, vehicles.name AS vehicle_name, start_date, end_date, bookings.status AS status FROM bookings INNER JOIN users ON bookings.user_id = users.user_id JOIN vehicles ON bookings.vehicle_id = vehicles.vehicle_id;
